@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Belikeyou</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <script>
+        window.addEventListener("load", () => {
+        // 第三步：进入 b.html 后，再自动滑到 section2
+        setTimeout(() => {
+        document.getElementById("sec2").scrollIntoView({
+            behavior: "smooth"
+        });
+        }, 800);
+});
+</script>
+    <div id="sec1"></div>
+    <header>
+        
+        <h12>BeLikeYou
+            <p>布莱狸</p>
+        </h12>
+    </header>
+
+    <nav>
+        <div id="sec2">
+        <ul>
+            
+            <a id="index">首页</a>
+
+                <script>
+                document.getElementById("index").addEventListener("click", () => {
+                    // 第一步：先滑到 A 页面的 section1
+                    document.getElementById("sec1").scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+                    // 第二步：等 1 秒（滑动完），再跳转到 b.html#section1
+                    setTimeout(() => {
+                        window.location.href = "index.html#sec1";
+                    }, 1000);
+});
+                </script>
+
+
+               
+                <a id="likepg">L!KE</a>
+
+                <script>
+                document.getElementById("likepg").addEventListener("click", () => {
+                    // 第一步：先滑到 A 页面的 section1
+                    document.getElementById("sec1").scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+                    // 第二步：等 1 秒（滑动完），再跳转到 b.html#section1
+                    setTimeout(() => {
+                        window.location.href = "likepg.html#sec1";
+                    }, 1000);
+});
+                </script>
+
+
+                <a id="wp">历史天气预报</a>
+
+                <script>
+                document.getElementById("wp").addEventListener("click", () => {
+                    // 第一步：先滑到 A 页面的 section1
+                    document.getElementById("sec1").scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+                    // 第二步：等 1 秒（滑动完），再跳转到 b.html#section1
+                    setTimeout(() => {
+                        window.location.href = "wp.html#sec1";
+                    }, 1000);
+});
+                </script>
+                
+                <a id="contectus">联系我们</a>
+
+                <script>
+                document.getElementById("contectus").addEventListener("click", () => {
+                    // 第一步：先滑到 A 页面的 section1
+                    document.getElementById("sec1").scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+                    // 第二步：等 1 秒（滑动完），再跳转到 b.html#section1
+                    setTimeout(() => {
+                        window.location.href = "contectus.html#sec1";
+                    }, 1000);
+});
+                </script>
+        </ul>
+    </nav>
+
+    <main>
+        <h11>
+            
+            <p>
+                <h1>
+                    L!KE
+                </h1>
+                |不是因为特别才勇敢，是因为你勇敢，所以特别。
+                
+                Life Is Kinda Epic —— when you choose to stand out.｜
+            </p>
+        </h1>
+        <h2>
+            我们的产品
+            <h3>
+                BeLikeYou x L!KE 
+                <p>
+                    <img src="img/likexblytsh.jpg" width="500" alt="img/JPG">
+                </p>
+                <p2>
+                    BLY x L!KE 
+                    当潮流态度遇上个性表达，Be Like You 和 L!KE 一拍即合，带来这款不只是穿在身上的态度T！
+
+                    狐耳轮廓 × 手绘涂鸦字母，
+                    撞色设计张扬不羁，
+                    写下的不是标语，是“我是谁”的宣言！
+                    一件T恤，不止是穿搭，更是你内心的呐喊：
+                    Be Bold. Be Free. Be Like You.
+
+                    穿上它，把“LIKE”变成“YOU”。
+                    <p4>
+                        L!KE Lifestyle 
+                        BLY studio
+                        BGB records/BGB production
+                    </p4>
+
+                    </p1>
+
+                </p2>
+                
+            </h3>
+            <h1>
+                L!KE 石墨灰文化衫
+                <h2>
+                    <img src="img/liketsh.jpg" width="400" alt="img/JPG">
+                </h2>
+                <p2>
+                    不是因为特别才勇敢，是因为你勇敢，所以特别。
+                    图案由潮流品牌L!KE 的字母组成
+                    当然，这几个字母组成的不只有图案，更是一种生活态度
+                    这一笔感叹号，也来自品牌的灵魂———  L「!」KE 我们把它从 Logo 中抽出，
+                    作为核心视觉放进这件文化衫，不是为了惊叹别人，而是提醒你：
+                    Life Is Kinda Epic —— when you choose to stand out.
+                    你不是为了迎合谁的期待才特别，你天生就有独立表达的权利。
+                    这是属于你自己的标点。属于 UNIQUE 的你。
+                </p2>
+            </h1>
+        </h2>
+    
+        
+    </main>
+
+    <footer>
+        <p>© 2025 Belikeyou. All rights reserved. Ver1.50</p>
+    </footer>
+
+</body>
+</html>

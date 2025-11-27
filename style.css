@@ -1,0 +1,80 @@
+html {
+    scroll-behavior: smooth;
+}
+/* 整体背景 */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    
+}
+
+/* 头部 */
+header {
+    
+      
+    color: rgb(27, 89, 175);
+    font-size: 127px;
+    font-family: comic Sans MS;
+    background-image: url("img/IMG_8994\ 2.JPG");
+    background-size: cover;      /* 自动铺满 */
+    background-repeat: no-repeat;/* 不重复 */
+    background-position: center; /* 居中 */
+    padding: 100px;
+    text-align: center;
+
+        
+      
+
+
+    
+}
+
+/* 导航栏 */
+nav {
+    background-color: #413e3e;
+}
+
+nav ul {
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* 主体内容 */
+main {
+    background-color: antiquewhite;
+    p {
+    margin-bottom: 10px;
+}
+    h11 {
+       text-align: center; 
+    }
+    h21 {
+       text-align: center; 
+    }
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* 页脚 */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 40px;
+}

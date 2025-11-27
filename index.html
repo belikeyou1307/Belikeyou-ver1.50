@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Belikeyou</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <script>
+        window.addEventListener("load", () => {
+        // 第三步：进入 b.html 后，再自动滑到 section2
+        setTimeout(() => {
+        document.getElementById("sec2").scrollIntoView({
+            behavior: "smooth"
+        });
+        }, 800);
+});
+</script>
+
+    <div id="sec1"></div>
+    <header>
+        
+        <h12>BeLikeYou
+            <p>布莱狸</a></p>
+        </h12>
+        
+    </header>
+    <div id="sec2"></div>
+    <nav>
+        
+            
+        
+            <ul>
+                <a id="index">首页</a>
+
+                <script>
+                document.getElementById("index").addEventListener("click", () => {
+                    // 第一步：先滑到 A 页面的 section1
+                    document.getElementById("sec1").scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+                    // 第二步：等 1 秒（滑动完），再跳转到 b.html#section1
+                    setTimeout(() => {
+                        window.location.href = "index.html#sec1";
+                    }, 1000);
+});
+                </script>
+
+
+               
+                <a id="likepg">L!KE</a>
+
+                <script>
+                document.getElementById("likepg").addEventListener("click", () => {
+                    // 第一步：先滑到 A 页面的 section1
+                    document.getElementById("sec1").scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+                    // 第二步：等 1 秒（滑动完），再跳转到 b.html#section1
+                    setTimeout(() => {
+                        window.location.href = "likepg.html#sec1";
+                    }, 1000);
+});
+                </script>
+
+
+                <a id="wp">历史天气预报</a>
+
+                <script>
+                document.getElementById("wp").addEventListener("click", () => {
+                    // 第一步：先滑到 A 页面的 section1
+                    document.getElementById("sec1").scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+                    // 第二步：等 1 秒（滑动完），再跳转到 b.html#section1
+                    setTimeout(() => {
+                        window.location.href = "wp.html#sec1";
+                    }, 1000);
+});
+                </script>
+                
+                <a id="contectus">联系我们</a>
+
+                <script>
+                document.getElementById("contectus").addEventListener("click", () => {
+                    // 第一步：先滑到 A 页面的 section1
+                    document.getElementById("sec1").scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+                    // 第二步：等 1 秒（滑动完），再跳转到 b.html#section1
+                    setTimeout(() => {
+                        window.location.href = "contectus.html#sec1";
+                    }, 1000);
+});
+                </script>
+
+
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        
+        <h2>属于我们的回忆</h2>
+        <h1>
+            网站更新啦！
+            <p>
+                历史版本｜ver1.00 https://steve0103.github.io/Be.LikeYou/index.html
+            </p>
+        </h1>
+        <h3>“有过感动的片刻 我比谁都深刻”
+            同频的我们相隔千里也近在咫尺🌟
+        </h3>
+    <p2>
+        <video controls width="600">
+    <source src="video/blyvd.mp4" width=400 type="video/mp4">
+    </video>
+    </p2>
+    <p5>
+      
+    </p5>
+    <h4>
+        布莱狸全家福✨
+    </h4>
+    <p4>
+        <img src="img/IMG_8994 2.JPG" width=600 alt="img/JPG">
+    </p4>
+    <h5>
+        BLY布莱狸第一届烟花晚会🎆
+        <p>
+            <video controls width="600">
+    <source src="video/blyyh.mp4" width=400 type="video/mp4">
+    </video>
+        </p>
+        
+    </h5>
+    </main>
+
+    <footer>
+        <p>© 2025 Belikeyou. All rights reserved. Ver1.50</p>
+    </footer>
+
+</body>
+</html>
